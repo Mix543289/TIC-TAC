@@ -29,4 +29,10 @@ int			parse_token_to_stack(t_app *app,
 int			parse_int(const char *str, size_t len, int *out);
 int			parse_search_multiple(const t_stack *stack, int value);
 int			stack_append_value(t_stack *stack, int value);
+void		app_init(t_app *app);
+void		stack_clear(t_stack *stack);
+void		app_cleanup(t_app *app);
+int			app_error(t_app *app);
+int			app_prepare(t_app *app);
+int			rank_normalize(t_stack *stack);
 #endif

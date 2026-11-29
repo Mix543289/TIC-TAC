@@ -18,14 +18,10 @@ int	main(int argc, char **argv)
 
 	app_init(&app);
 	if (!parse_arguments(&app, argc, argv))
-	{
-		write(2, "Error\n", 6);
-		app_cleanup(&app);
-		return (1);
-	}
+		return (app_error(&app));
 	app_cleanup(&app);
 	return (0);
 }
 // Init de la struct app
-// Verification que la fonctionne. En cas d' echec, affichage de "error", puis clean de app et retour (1). ECHEC
+// Verification que la fonctionne. En cas d' echec, affichage de "error", puis clean de app et retour (1). ECHEC (fait dans app error now)
 // sinon clean de app apres operations et retour(0). Move along citizen.
