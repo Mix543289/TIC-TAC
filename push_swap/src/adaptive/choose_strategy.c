@@ -3,25 +3,38 @@
 /*                                                        :::      ::::::::   */
 /*   choose_strategy.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: marvin <marvin@student.42.fr>              +#+  +:+       +#+        */
+/*   By: dcharbon <dcharbon@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/24 21:53:01 by lragot            #+#    #+#             */
-/*   Updated: 2026/11/25 05:28:55 by marvin           ###   ########.fr       */
+/*   Created: 2026/12/03 23:13:07 by dcharbon          #+#    #+#             */
+/*   Updated: 2026/12/03 23:40:08 by dcharbon         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../../include/push_swap.h"
 
-float dispatcher(t_stack a)
+void	dispatcher(t_app *app)
 {
-    float percent;
-    percent = compute_disorder(a);
+	t_mode	mode;
 
-    if (percent < 0.2 || NB(a) <= 5)
-        simple;
-    else if (percent >= 0.2 && percent < 0.5)
-        medium;
-    else if (percent >= 0.5)
-        complex;  
-    return(percent)
+	mode = app->options.mode;
+	if (mode == MODE_ADAPTIVE)
+	{
+		if (app->initial_size <= 5)
+			mode = MODE_COMPLEX;
+		else if (app->stats.disorder < 0.2)
+			mode = MODE_SIMPLE;
+		else if (app->stats.disorder < 0.5)
+			mode = MODE_MEDIUM;
+		else
+			mode = MODE_COMPLEX;
+	}
+	app->stats.used_mode = mode;
+	if (stack_is_sorted(&app->a))
+		return ;
+	if (mode == MODE_SIMPLE)
+		sort_simple(&app->a, &app->b, &app->stats);
+	else if (mode == MODE_MEDIUM)
+		sort_medium(&app->a, &app->b, &app->stats);
+	else if (mode == MODE_COMPLEX)
+		sort_complex(&app->a, &app->b, &app->stats);
 }

@@ -16,6 +16,5 @@ void	app_init(t_app *app)
 {
 	ft_bzero(app, sizeof(*app));
 	app->options.mode = MODE_ADAPTIVE;
-    app->options.bench = 0;
+	app->options.bench = 0;
 }
-

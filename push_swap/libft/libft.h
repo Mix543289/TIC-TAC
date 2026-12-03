@@ -6,7 +6,7 @@
 /*   By: marvin <marvin@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/22 09:49:05 by dcharbon          #+#    #+#             */
-/*   Updated: 2026/11/25 05:15:40 by marvin           ###   ########.fr       */
+/*   Updated: 2026/12/01 01:55:04 by marvin           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,6 +21,7 @@
 # include <stdio.h>
 # include <stdarg.h>
 # include <limits.h>
+# include <stddef.h>
 
 typedef struct s_list
 {
@@ -84,5 +85,8 @@ int	ft_putptr(void *ptr);
 
 
 char	*get_next_line(int fd);
+
+int		ft_abs(int nb);
+int		ft_max(int a, int b);
 
 #endif 

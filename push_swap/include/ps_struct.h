@@ -54,8 +54,8 @@ typedef struct s_options
 
 typedef struct s_stats
 {
-	long	counts[11];
-	long	total;
+	int		counts[11];
+	int		total;
 	double	disorder;
 	int		write;
 	t_mode	used_mode;
@@ -69,5 +69,20 @@ typedef struct s_app
 	t_stats		stats;
 	int			initial_size;
 }	t_app;
+
+typedef struct s_chunk
+{
+	int	start;
+	int	end;
+}	t_chunk;
+
+typedef struct s_move
+{
+	int	pos_a;
+	int	pos_b;
+	int	cost_a;
+	int	cost_b;
+	int	total;
+}	t_move;
 
 #endif

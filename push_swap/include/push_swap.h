@@ -35,4 +35,9 @@ void		app_cleanup(t_app *app);
 int			app_error(t_app *app);
 int			app_prepare(t_app *app);
 int			rank_normalize(t_stack *stack);
+void		bench_init(t_stats *stats);
+void		bench_report(t_stats *stats, t_mode mode);
+void		bench_print_operations(t_stats *stats);
+void		app_run(t_app *app);
+int			stack_is_sorted(const t_stack *stack);
 #endif

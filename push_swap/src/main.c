@@ -19,6 +19,9 @@ int	main(int argc, char **argv)
 	app_init(&app);
 	if (!parse_arguments(&app, argc, argv))
 		return (app_error(&app));
+	if (!app_prepare(&app))
+		return (app_error(&app));
+	app_run(&app);
 	app_cleanup(&app);
 	return (0);
 }
