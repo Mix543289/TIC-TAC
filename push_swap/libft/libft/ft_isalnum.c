@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isalnum.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dcharbon <dcharbon@student.42lehavre.fr    +#+  +:+       +#+        */
+/*   By: dcharbon <dcharbon@student.42lehavre.fr>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 14:47:30 by dcharbon          #+#    #+#             */
 /*   Updated: 2026/12/08 14:47:30 by dcharbon         ###   ########.fr       */

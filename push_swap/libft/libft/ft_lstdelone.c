@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstdelone.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dcharbon <dcharbon@student.42lehavre.fr    +#+  +:+       +#+        */
+/*   By: dcharbon <dcharbon@student.42lehavre.fr>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 15:13:09 by dcharbon          #+#    #+#             */
 /*   Updated: 2026/12/08 15:13:09 by dcharbon         ###   ########.fr       */

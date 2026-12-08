@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstiter.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dcharbon <dcharbon@student.42lehavre.fr    +#+  +:+       +#+        */
+/*   By: dcharbon <dcharbon@student.42lehavre.fr>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 15:13:15 by dcharbon          #+#    #+#             */
 /*   Updated: 2026/12/08 15:13:15 by dcharbon         ###   ########.fr       */

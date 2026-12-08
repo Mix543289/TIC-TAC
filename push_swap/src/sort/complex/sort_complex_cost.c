@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   sort_complex_cost.c                                :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dcharbon <dcharbon@student.42lehavre.fr    +#+  +:+       +#+        */
+/*   By: dcharbon <dcharbon@student.42lehavre.fr>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 15:19:18 by dcharbon          #+#    #+#             */
 /*   Updated: 2026/12/08 15:19:18 by dcharbon         ###   ########.fr       */

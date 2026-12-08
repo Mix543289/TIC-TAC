@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: lragot <lragot@student.42lehavre.fr        +#+  +:+       +#+        */
+/*   By: lragot <lragot@student.42lehavre.fr>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 14:37:44 by lragot            #+#    #+#             */
 /*   Updated: 2026/12/08 14:37:44 by lragot           ###   ########.fr       */

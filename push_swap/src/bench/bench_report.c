@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   bench_report.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dcharbon <dcharbon@student.42lehavre.fr    +#+  +:+       +#+        */
+/*   By: dcharbon <dcharbon@student.42lehavre.fr>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 15:16:34 by dcharbon          #+#    #+#             */
 /*   Updated: 2026/12/08 15:16:34 by dcharbon         ###   ########.fr       */

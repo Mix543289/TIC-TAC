@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   sort_medium_utils.c                                :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dcharbon <dcharbon@student.42lehavre.fr    +#+  +:+       +#+        */
+/*   By: dcharbon <dcharbon@student.42lehavre.fr>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 15:19:52 by dcharbon          #+#    #+#             */
 /*   Updated: 2026/12/08 15:19:52 by dcharbon         ###   ########.fr       */
