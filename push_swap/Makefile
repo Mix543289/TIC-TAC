@@ -11,7 +11,7 @@ INCLUDES = -Iinclude -I$(LIBFT_DIR)
 SRC = src/adaptive/choose_strategy.c \
 	src/adaptive/disorder.c \
 	src/app/app_error.c \
-	src/app/app_finish.c \
+	src/app/app_cleanup.c \
 	src/app/app_init.c \
 	src/app/app_prepare.c \
 	src/app/app_run.c \
