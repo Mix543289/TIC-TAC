@@ -25,5 +25,3 @@ int	parse_search_multiple(const t_stack *stack, int value)
 	}
 	return (0);
 }
-
-// check des valeurs deja presentes.

@@ -28,6 +28,3 @@ void	stack_clear(t_stack *stack)
 	stack->tail = NULL;
 	stack->size = 0;
 }
-
-// Libere tous les nodes et reset stack a.
-// sauvegarde du next puis free node et reinsert du next.

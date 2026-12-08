@@ -54,7 +54,3 @@ int	parse_scan_arg(t_app *app, const char *arg)
 	}
 	return (checked);
 }
-
-// Check caracteres ignores.
-// 1 : token found. 0 : no more tokens.
-// Le token devient un int qui go a la FIN de la pile A.

@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                       :::      ::::::::    */
-/*   parse_int.c                                       :+:      :+:    :+:    */
-/*                                                   +:+ +:+         +:+      */
-/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
-/*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/26 01:40:02 by username         #+#    #+#              */
-/*   Updated: 2026/12/04 14:30:20 by username        ###   ########.fr        */
+/*                                                        :::      ::::::::   */
+/*   parse_int.c                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: dcharbon <dcharbon@student.42lehavre.fr    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/08 15:18:17 by dcharbon          #+#    #+#             */
+/*   Updated: 2026/12/08 15:18:17 by dcharbon         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -52,6 +52,3 @@ int	parse_int(const char *str, size_t len, int *out)
 	*out = (int)(result * sign);
 	return (1);
 }
-
-// Check et accumule un chiffre sans depasser les limites d'un int.
-// Convert une chaine de longueur len en int et retourne 1 si valide, 0 sinon.
