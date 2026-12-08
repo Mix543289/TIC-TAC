@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                       :::      ::::::::    */
+/*   disorder.c                                        :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/12/04 14:29:11 by username         #+#    #+#              */
+/*   Updated: 2026/12/04 14:29:11 by username        ###   ########.fr        */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "../../include/push_swap.h"
 
 double	compute_disorder(const t_stack *a)
@@ -10,7 +22,7 @@ double	compute_disorder(const t_stack *a)
 	if (!a || a->size < 2)
 		return (0.0);
 	inversions = 0;
-	pairs = (long long)a->size * (a->size - 1) / 2;
+	pairs = (long long) a->size * (a->size - 1) / 2;
 	first = a->head;
 	while (first)
 	{
@@ -23,5 +35,5 @@ double	compute_disorder(const t_stack *a)
 		}
 		first = first->next;
 	}
-	return ((double)inversions / (double)pairs);
+	return ((double) inversions / (double) pairs);
 }

@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   parse_arguments.c                                  :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: dcharbon <dcharbon@student.42.fr>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/25 23:53:10 by dcharbon          #+#    #+#             */
-/*   Updated: 2026/11/27 00:26:14 by dcharbon         ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   parse_arguments.c                                 :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/25 23:53:10 by username         #+#    #+#              */
+/*   Updated: 2026/12/04 14:30:58 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,5 +33,3 @@ int	parse_arguments(t_app *app, int argc, char **argv)
 	app->initial_size = app->a.size;
 	return (1);
 }
-
-

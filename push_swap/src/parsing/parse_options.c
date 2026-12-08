@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   parse_options.c                                    :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: dcharbon <dcharbon@student.42.fr>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/26 07:01:31 by dcharbon          #+#    #+#             */
-/*   Updated: 2026/11/27 00:34:18 by dcharbon         ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   parse_options.c                                   :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/26 07:01:31 by username         #+#    #+#              */
+/*   Updated: 2026/12/04 14:30:21 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -77,8 +77,3 @@ int	parse_options(t_app *app, int argc, char **argv)
 	}
 	return (1);
 }
-
-// Compare (strcmp) deux chaines et retourne 1 si identiques, 0 sinon.
-// ID une option par comparaison et retourne son flag, ou FLAG_NONE si inconnue.
-// save le mode de tri et refuse plusieurs modes via flag de check.
-// Lecture des arguments, save les options et refuse les flags invalides.

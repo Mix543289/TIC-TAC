@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   parse_tokens.c                                     :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: dcharbon <dcharbon@student.42.fr>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/26 22:59:34 by dcharbon          #+#    #+#             */
-/*   Updated: 2026/11/27 00:26:19 by dcharbon         ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   parse_tokens.c                                    :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/26 22:59:34 by username         #+#    #+#              */
+/*   Updated: 2026/12/04 14:30:23 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ static int	parse_is_space(char c)
 }
 
 int	parse_next_token(const char *s, size_t *cursor,
-		const char **start, size_t *len)
+	const char	**start, size_t *len)
 {
 	size_t	i;
 
