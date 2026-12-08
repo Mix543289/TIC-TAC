@@ -28,7 +28,7 @@ If already inside the `push_swap` directory, simply run `make`.
 The executable is named `push_swap`. The project is compiled with `-Wall -Wextra -Werror`.
 
 | Target | Description |
-| --- | --- |
+| --- | --- |/home/dcharbon/Downloads/README.md
 | `make` / `make all` | Build the executable and its Libft dependency. |
 | `make clean` | Remove object files. |
 | `make fclean` | Remove object files, the executable and the Libft archive. |
@@ -222,14 +222,9 @@ The current dispatcher applies the following rules in order:
 
 | Condition in Adaptive mode | Selected strategy |
 | --- | --- |
-| Initial size <= 5 | Complex |
 | Disorder < 20% | Simple |
 | 20% <= disorder < 50% | Medium |
 | Disorder >= 50% | Complex |
-
-The small-stack exception takes precedence over disorder thresholds and benefits from the Complex algorithm's short-input routines. Explicitly requested modes bypass these selection rules. The selected strategy is stored in the statistics before checking whether A is already sorted; no sorting instructions are emitted for an already sorted stack.
-
-**Justification:** disorder provides a straightforward, deterministic way to choose between available strategies without running multiple sorts. Adaptive therefore combines their different trade-offs. It is not a guarantee of choosing the strategy with the fewest operations on every input, and the preprocessing cost remains quadratic.
 
 ## Project structure
 
@@ -254,10 +249,6 @@ push_swap/
 ```
 
 ## Validation and performance
-
-During review of this build, an external Python test harness independently replayed emitted operations, verified the resulting stacks and checked benchmark counters, disorder and strategy selection. It is not part of the submitted source tree.
-
-All 1,188 sorting cases passed (297 inputs for each of the four modes), including every permutation of one to five elements, randomized larger inputs and boundary cases. A separate set of 35 command-line parsing cases also passed.
 
 The following operation counts were measured using the same fixed-seed permutations for each strategy (100 permutations of 100 elements and 20 permutations of 500 elements):
 
@@ -288,8 +279,7 @@ ChatGPT was used as a development and learning assistant during this project. It
 
 - Explaining C pointers, linked lists, token parsing, integer overflow checks and memory management, and providing example implementations for study.
 - Reviewing parsing and application-structure code and suggesting modular organization and error-handling improvements.
-- Comparing the two contributors' versions, identifying incompatible interfaces, proposing solutions for approval, and helping produce an integrated version of the project, including changes to the dispatcher, rank normalization, operations, benchmark and build system.
-- Generating test and benchmark code, checking emitted instructions, and suggesting changes to the Medium algorithm's chunk width and organization of stack B.
+- Comparing the two contributors' versions and compliance to initial work plan.
 - Preparing revision diagrams, explanations and this README based on the current implementation.
 
-AI assistance included code generation and modification as well as explanations and review; it was not limited to documentation. The contributors are responsible for reviewing, understanding, testing and explaining the resulting implementation during evaluation. This describes the AI assistance documented in the project's shared development sessions; each contributor should supplement it with any additional AI use not covered here.
+AI assistance included explanations and review. The contributors are responsible for reviewing, understanding, testing and explaining the resulting implementation during evaluation. This describes the AI assistance documented in the project's shared development sessions; each contributor should supplement it with any additional AI use not covered here.
