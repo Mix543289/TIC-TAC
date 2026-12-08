@@ -28,7 +28,7 @@ If already inside the `push_swap` directory, simply run `make`.
 The executable is named `push_swap`. The project is compiled with `-Wall -Wextra -Werror`.
 
 | Target | Description |
-| --- | --- |/home/dcharbon/Downloads/README.md
+| --- | --- |
 | `make` / `make all` | Build the executable and its Libft dependency. |
 | `make clean` | Remove object files. |
 | `make fclean` | Remove object files, the executable and the Libft archive. |

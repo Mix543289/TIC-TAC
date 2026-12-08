@@ -66,4 +66,4 @@ fclean: clean
 
 re: fclean all
 
-.PHONY: all clean fclean re test-sorts
+.PHONY: all clean fclean re
