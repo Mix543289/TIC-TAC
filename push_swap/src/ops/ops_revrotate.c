@@ -1,66 +1,72 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   ops_revrotate.c                                    :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: marvin <marvin@student.42.fr>              +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/25 18:48:53 by marvin            #+#    #+#             */
-/*   Updated: 2026/11/25 18:48:53 by marvin           ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   ops_revrotate.c                                   :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/25 18:48:53 by username         #+#    #+#              */
+/*   Updated: 2026/11/27 01:22:37 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../../include/push_swap.h"
 
-static void revrotate(t_stack *stack)
+static void	revrotate(t_stack *stack)
 {
-    t_node  *node;
-    t_node  *node_head;
+	t_node	*node;
+	t_node	*node_head;
 
-    node = stack->tail;
-    node_head = stack->head;
-    stack->tail = node->prev;
-    stack->tail->next = NULL;
-    node->prev = NULL;
-    stack->head = node;
-    node_head->prev = node;
-    node->next = node_head;
-    return ;
+	node = stack->tail;
+	node_head = stack->head;
+	stack->tail = node->prev;
+	stack->tail->next = NULL;
+	node->prev = NULL;
+	stack->head = node;
+	node_head->prev = node;
+	node->next = node_head;
+	return ;
 }
-void rra(t_stack *a,t_stats *stats)
+
+void	rra(t_stack *a, t_stats *stats)
 {
-    if (!a || !a->tail || !a->tail->prev)
-        return ;
-    revrotate(a);
-    if (!stats)
-        return ;
-    if (stats->write == 0)
-        write(1, "rra\n", 4);
-    bench_add(stats, 8);
-    return ;
+	if (!a || !a->tail || !a->tail->prev)
+		return ;
+	revrotate(a);
+	if (!stats)
+		return ;
+	if (stats->write == 0)
+		write(1, "rra\n", 4);
+	bench_add(stats, 8);
+	return ;
 }
-void rrb(t_stack *b,t_stats *stats)
+
+void	rrb(t_stack *b, t_stats *stats)
 {
-    if (!b || !b->tail || !b->tail->prev)
-        return ;
-    revrotate(b);
-    if (!stats)
-        return ;
-    if (stats->write == 0)
-        write(1, "rrb\n", 4);
-    bench_add(stats, 9);
-    return ;
+	if (!b || !b->tail || !b->tail->prev)
+		return ;
+	revrotate(b);
+	if (!stats)
+		return ;
+	if (stats->write == 0)
+		write(1, "rrb\n", 4);
+	bench_add(stats, 9);
+	return ;
 }
-void rrr(t_stack *a, t_stack *b,t_stats *stats)
+
+void	rrr(t_stack *a, t_stack *b, t_stats *stats)
 {
-    if (a && a->tail && a->tail->prev)
-        revrotate(a);
-    if (b && b->tail && b->tail->prev)
-        revrotate(b);
-    if (!stats)
-        return ;
-    if (stats->write == 0)
-        write(1, "rrr\n", 4);
-    bench_add(stats, 10);
-    return ;
+	if ((!a || !a->tail || !a->tail->prev)
+		&& (!b || !b->tail || !b->tail->prev))
+		return ;
+	if (a && a->tail && a->tail->prev)
+		revrotate(a);
+	if (b && b->tail && b->tail->prev)
+		revrotate(b);
+	if (!stats)
+		return ;
+	if (stats->write == 0)
+		write(1, "rrr\n", 4);
+	bench_add(stats, 10);
+	return ;
 }

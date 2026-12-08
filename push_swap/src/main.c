@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   main.c                                             :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: dcharbon <dcharbon@student.42.fr>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/25 23:48:00 by dcharbon          #+#    #+#             */
-/*   Updated: 2026/11/26 00:14:08 by dcharbon         ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   main.c                                            :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/25 23:48:00 by username         #+#    #+#              */
+/*   Updated: 2026/12/04 14:28:49 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,14 +18,10 @@ int	main(int argc, char **argv)
 
 	app_init(&app);
 	if (!parse_arguments(&app, argc, argv))
-	{
-		write(2, "Error\n", 6);
-		app_cleanup(&app);
-		return (1);
-	}
+		return (app_error(&app));
+	if (!app_prepare(&app))
+		return (app_error(&app));
+	app_run(&app);
 	app_cleanup(&app);
 	return (0);
 }
-// Init de la struct app
-// Verification que la fonctionne. En cas d' echec, affichage de "error", puis clean de app et retour (1). ECHEC
-// sinon clean de app apres operations et retour(0). Move along citizen.

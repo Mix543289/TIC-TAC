@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ps_struct.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: lragot <lragot@student.42lehavre.fr>       +#+  +:+       +#+        */
+/*   By: dcharbon <dcharbon@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 22:58:11 by lragot            #+#    #+#             */
-/*   Updated: 2026/11/26 00:09:45 by lragot           ###   ########.fr       */
+/*   Updated: 2026/11/26 22:17:29 by dcharbon         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,6 +28,16 @@ typedef struct s_stack
 	int		size;
 }	t_stack;
 
+typedef enum e_flag
+{
+	FLAG_NONE,
+	FLAG_SIMPLE,
+	FLAG_MEDIUM,
+	FLAG_COMPLEX,
+	FLAG_ADAPTIVE,
+	FLAG_BENCH
+}	t_flag;
+
 typedef enum e_mode
 {
 	MODE_ADAPTIVE,
@@ -44,8 +54,8 @@ typedef struct s_options
 
 typedef struct s_stats
 {
-	long	counts[11];
-	long	total;
+	int		counts[11];
+	int		total;
 	double	disorder;
 	int		write;
 	t_mode	used_mode;
@@ -59,5 +69,20 @@ typedef struct s_app
 	t_stats		stats;
 	int			initial_size;
 }	t_app;
+
+typedef struct s_chunk
+{
+	int	start;
+	int	end;
+}	t_chunk;
+
+typedef struct s_move
+{
+	int	pos_a;
+	int	pos_b;
+	int	cost_a;
+	int	cost_b;
+	int	total;
+}	t_move;
 
 #endif
